@@ -4,6 +4,8 @@ Espaço para a divulgação de vagas para desenvolvedores e desenvolvedoras Andr
 
 Vagas disponíveis no link: https://github.com/androiddevbr/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/androiddevbr/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ### Cadastrando uma vaga
 
 Crie uma **issue** no link: https://github.com/androiddevbr/vagas/issues/new
